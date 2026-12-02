@@ -2,13 +2,20 @@
 
 A deep learning framework for cell-type annotation in histopathology H&E images, using spatially-registered omics data as training supervision. Accept any omics and any spatial resolution.
 
+<img width="960" height="574" alt="meowcat_hero" src="https://github.com/user-attachments/assets/acd0c5e9-8fd9-4bd6-bef3-03b512e9d386" />
+
+
 <img width="5627" height="4301" alt="figure1_github" src="https://github.com/user-attachments/assets/5bf5b12c-95a9-4359-9b9e-abd1a5a1319a" />
 
 
 
 For detailed usage instructions and various applications of MeowCat, you can also check [MeowCat Documentation](https://meowcat.readthedocs.io/)
 
-Datasets for demo usage can be downloaded in: [10.5281/zenodo.20337757](https://zenodo.org/records/20337757) and [10.5281/zenodo.20337288](https://zenodo.org/records/20337288).
+Datasets for demo usage can be downloaded in: [10.5281/zenodo.20337757
+        
+        ](https://zenodo.org/records/20337757) and [10.5281/zenodo.20337288
+        
+        ](https://zenodo.org/records/20337288).
 
 Trained weights for lung cancer, Kidney, GBM and atherosclerosis can be downloaded in: https://huggingface.co/liranmao/MeowCat-Models. MeowCat predicted single-cell-resolution spatial cell type predictions for the TCGA LUAD and CPTAC LUAD are available at https://huggingface.co/datasets/liranmao/meowcat-predictions. 
 
